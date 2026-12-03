@@ -392,7 +392,7 @@ section{ padding: clamp(64px, 9vw, 120px) 0; }
   align-items: baseline;
 }
 .item-card .name{ font-weight: 700; letter-spacing: .01em; }
-.item-card .desc{ display:block; font-size: 14px; color: var(--muted); margin-top: 3px; font-weight: 400; text-transform: none; letter-spacing: 0; }
+.item-card .desc{ display:inline; font-size: 14px; color: var(--muted); margin-left: 6px; font-weight: 400; text-transform: none; letter-spacing: 0; }
 .item-card .price{
   white-space: nowrap;
   font-weight: 700;
