@@ -402,11 +402,12 @@ section{ padding: clamp(64px, 9vw, 120px) 0; }
 
 @media (max-width: 520px){
   .item-card{
-    column-gap: 12px;
+    column-gap: 4px;
     align-items: flex-start;
   }
   .item-card .name{ flex: 1 1 auto; min-width: 0; }
   .item-card .price{ flex: 0 0 auto; }
+  .item-card .desc{ margin-left: 1px; font-size: 12px; }
 }
 
 /* --------------------------------------- stat row ---------------------------- */
