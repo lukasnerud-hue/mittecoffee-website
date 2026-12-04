@@ -455,6 +455,52 @@ section{ padding: clamp(64px, 9vw, 120px) 0; }
 .promo h2{ color: #fff; }
 .promo .lede{ color: rgba(255,255,255,.88); }
 
+/* -------------------------------------- announce box --------------------------- */
+.announce{
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 64px);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: clamp(28px, 4vw, 56px);
+}
+.announce-media{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.announce-media img{
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  width: 100%;
+}
+.announce-media img:last-child{ margin-top: 32px; }
+.announce-headline{ color: var(--red); margin: 0; }
+.announce-sub{
+  display: block;
+  margin-top: 10px;
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.announce-addr{
+  display: inline-block;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.announce-addr:hover{ color: var(--red); }
+
+@media (max-width: 760px){
+  .announce{ grid-template-columns: 1fr; }
+  .announce-media{ order: -1; }
+}
+
 /* ----------------------------------------- footer ------------------------------ */
 .site-footer{
   background: var(--ink);
